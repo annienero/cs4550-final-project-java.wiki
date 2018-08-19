@@ -64,6 +64,8 @@ deleteReview: @DeleteMapping("/api/review/{reviewId}")
 
 findAllReviewsForSong: @GetMapping("/api/song/{songId}/review")
 
+findFollowedReviews: @GetMapping("/api/review/follow")
+
 # Rating
 findAllRatings: @GetMapping("/api/rating")
 
