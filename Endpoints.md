@@ -49,6 +49,8 @@ updateSong: @PutMapping("/api/song/{id}")
 
 deleteSong: @DeleteMapping("/api/song/{id}")
 
+findUploadsForArtist: @GetMapping("/api/user/{userId}/song")
+
 # Review
 findAllReviews: @GetMapping("/api/review")
 
@@ -88,3 +90,32 @@ updateComment: @PutMapping("/api/comment/{commentId}")
 deleteComment: @DeleteMapping("/api/comment/{commentId}")
 
 findAllCommentsForReview: @GetMapping("/api/review/{reviewId}/comment")
+
+# Follow
+
+follow: @PostMapping("/api/follow/{userId}")
+
+** Logged in user will follow userId **
+
+getFollowing: @GetMapping("/api/user/{userId}/following")
+
+** Get all users followed by userId **
+
+getFollowers: @GetMapping("/api/user/{userId}/followers")
+
+** Get all of userId's followers **
+
+getCurUserFollowing: @GetMapping("/api/user/following")
+
+** Get all users followed by the currently logged in user **
+
+getCurUserFollowers: @GetMapping("/api/user/followers")
+
+** Get all users following the currently logged in user **
+
+findAllFollows: @GetMapping("/api/follow")
+
+findFollowById: @GetMapping("/api/follow/{id}")
+
+deleteFollow: @DeleteMapping("/api/follow/{id}")
+
