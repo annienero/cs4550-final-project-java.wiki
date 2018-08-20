@@ -1,1 +1,1 @@
-f
+Any user can visit https://amused-cs4550.herokuapp.com/public-profile/chase to see Chase's reviews.
