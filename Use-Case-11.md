@@ -1,1 +1,1 @@
-d
+Log in as admin/admin. Click on the Admin Page link in the nav bar. Click the delete button for any user. The user list will be rendered again and the deleted user will not be there.
