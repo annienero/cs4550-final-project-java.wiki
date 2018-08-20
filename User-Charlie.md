@@ -1,1 +1,1 @@
-Log in as Charlie. Click the profile button on the nav bar. You will see Charlie's profile, which you can edit. You can scroll down to see a song Charlie has created. If you want to add another song, click "Add a Song" on the nav bar and type in a name for a new song.
+Log in as Charlie. Click the profile button on the nav bar. You will see Charlie's profile, which you can edit. You can scroll down to see a song Charlie has created as well as lastFM songs by Charlie. If you want to add another song, click "Add a Song" on the nav bar and type in a name for a new song.
