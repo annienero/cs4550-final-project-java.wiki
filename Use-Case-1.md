@@ -1,1 +1,1 @@
-po
+Log in as follower/follower. Go to https://amused-cs4550.herokuapp.com/public-profile/chase and hit the follow button on the cover photo. Go to the home page by clicking aMused in the top left. See Chase's reviews. If you go back to https://amused-cs4550.herokuapp.com/public-profile/chase and click unfollow and then return to the home page, you will no longer see any reviews.
