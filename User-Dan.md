@@ -1,1 +1,1 @@
-# User dan/dan
+Log in as Dan. Click the profile button on the nav bar. You will see Dan's profile, which you can edit. Clicking on the "View Your Public Profile" button will take you to Dan's public profile. On this page, you can see his cover photo and profile picture.
