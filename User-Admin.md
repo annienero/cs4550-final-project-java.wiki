@@ -1,1 +1,1 @@
-# User admin/admin
+Log in as Admin. On the home page, you can see the current most popular songs and artists. Admin can search for songs and users in the search bar and can also view and edit their own profile. Admin can click the link in the nav bar to go to the admin page to edit and add users.
