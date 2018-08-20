@@ -1,1 +1,1 @@
-f
+Log in as admin/admin. Click on the Admin Page link in the nav bar. Click the edit button on one of the users and notice their information pop up on the top of the list. Edit info and click Save to see the list update.
