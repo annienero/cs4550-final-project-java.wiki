@@ -1,1 +1,1 @@
-f
+Log in as Bob/bob. Click the profile button on the nav bar. Click on the "View Your Public Profile" button to see Bob's reviews. 
