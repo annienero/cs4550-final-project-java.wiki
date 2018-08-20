@@ -1,1 +1,1 @@
-f
+To view details of domain objects, you don't need to be logged in. In the top right, type your search into the search bar. This could be the name of a song or a user. Click into any of these to see more details and interact more with the objects.
