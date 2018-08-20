@@ -1,1 +1,1 @@
-# User alice/alice
+Log in as Alice. On the home page, you can see that Alice follows the user Chase and here she can see all of his reviews sorted by time. She can also see the current most popular songs and artists. Alice can search for songs and users in the search bar. She can also view and edit her own profile.
