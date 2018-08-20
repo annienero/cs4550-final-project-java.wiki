@@ -1,1 +1,1 @@
-f
+Log in as admin/admin. Click on the Admin Page link in the nav bar. Type in user info on the top of the page and then click the add button. Your new user will be rendered in the list.
