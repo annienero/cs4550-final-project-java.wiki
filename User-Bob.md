@@ -1,1 +1,1 @@
-# User bob/bob
+Log in as Bob. Click the profile button on the nav bar. You will see Bob's profile, which you can edit. Clicking on the "View Your Public Profile" button will take you to Bob's public profile. On this page, you can see the two reviews he has left.
