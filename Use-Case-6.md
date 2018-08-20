@@ -1,1 +1,1 @@
-On https://amused-cs4550.herokuapp.com/public-profile/chase, you can see the ratings Chase has left on his reviews, which are all left on a song that's listed in the review.
+Log in as Charlie. Click "Add a Song" on the nav bar and type in a name for a new song. View this song in Charlie's profile.
