@@ -1,1 +1,1 @@
-d
+Log in as admin/admin. Click on the Admin Page link in the nav bar. Once the users load, you can see them rendered in a list.
