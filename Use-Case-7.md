@@ -1,1 +1,1 @@
-f
+Go to https://amused-cs4550.herokuapp.com/public-profile/chase. You can see the reviews Chase has left on a song, and you can see the ratings he has left for each review.
